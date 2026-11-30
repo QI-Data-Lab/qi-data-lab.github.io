@@ -37,18 +37,13 @@ These are **research prototypes and outputs, not certified production services**
 
 **Research goal — Agentic QI:** connect these pillars so software agents can discover, interpret, verify and exchange quality evidence across trusted systems. This is a research direction, **not a claim that an autonomous production service has been deployed**.
 
-## Publications and conference contributions
-
-### MSE 2026 in Darmstadt
-
-- **Lecture D06.1, 1 October 2026.** Mehran Monavari. *Trust Stability in Digital Quality Infrastructure: A Information Theoretical Perspective for High-Frequency AI-Enabled Materials Ecosystems.* [DGM lecture record](https://dgm.inventum.de/app/medialibrary/show/eventItem/019c15c1-ab86-7168-9b20-7621bd04d8f1).
-- **Poster D03-1374, 30 September 2026.** Mehran Monavari. *Verifiable Credentials for Digital Quality Infrastructure: A Policy-Resolved Evidence-Graph Framework.* [DGM poster record](https://dgm.inventum.de/app/medialibrary/show/eventItem/019f1901-b487-724c-b580-13fc2471462f).
-
-### Selected publications
+## Publications
 
 1. **2026 · Journal article:** Johannes van de Kreeke, Michael Melzer, Mehran Monavari and Silke Richter. *The digital reference material document (DRMD): a new member of the DCC-based family of quality documents.* **Accreditation and Quality Assurance.** [DOI: 10.1007/s00769-026-01730-9](https://doi.org/10.1007/s00769-026-01730-9).
-2. **2025 · Conference paper:** Matthias Prellwitz, Claudia Koch, Silke Richter, Johannes van de Kreeke, Michael Melzer and Mehran Monavari. *The Digital Reference Material Document: From Paper Certificates to Interoperable Data Objects in Digital Quality Infrastructure.* **IMEKO TC6 / M4DConf 2025.** [Full paper (PDF)](https://www.imeko.org/publications/tc6-2025/IMEKO-TC6-2025-067.pdf).
-3. **2024 · Conference abstract:** Mehran Monavari (presenting author), Matthias Prellwitz and Claudia Koch. *Quality-X MVD: A Minimal Viable Dataspace for Quality Infrastructure.* **4th International DCC Conference proceedings.** [Abstract in proceedings (PDF)](https://oar.ptb.de/files/download/681c53eb53218de84f08e929).
+2. **Lecture, 1 October 2026.** Mehran Monavari. *Trust Stability in Digital Quality Infrastructure: A Information Theoretical Perspective for High-Frequency AI-Enabled Materials Ecosystems.* MSE 2026, Darmstadt, session D06.1. [DGM lecture record](https://dgm.inventum.de/app/medialibrary/show/eventItem/019c15c1-ab86-7168-9b20-7621bd04d8f1).
+3. **Poster, 30 September 2026.** Mehran Monavari. *Verifiable Credentials for Digital Quality Infrastructure: A Policy-Resolved Evidence-Graph Framework.* MSE 2026, Darmstadt, poster D03-1374. [DGM poster record](https://dgm.inventum.de/app/medialibrary/show/eventItem/019f1901-b487-724c-b580-13fc2471462f).
+4. **2025 · Conference paper:** Matthias Prellwitz, Claudia Koch, Silke Richter, Johannes van de Kreeke, Michael Melzer and Mehran Monavari. *The Digital Reference Material Document: From Paper Certificates to Interoperable Data Objects in Digital Quality Infrastructure.* **IMEKO TC6 / M4DConf 2025.** [Full paper (PDF)](https://www.imeko.org/publications/tc6-2025/IMEKO-TC6-2025-067.pdf).
+5. **2024 · Conference abstract:** Mehran Monavari (presenting author), Matthias Prellwitz and Claudia Koch. *Quality-X MVD: A Minimal Viable Dataspace for Quality Infrastructure.* **4th International DCC Conference proceedings.** [Abstract in proceedings (PDF)](https://oar.ptb.de/files/download/681c53eb53218de84f08e929).
 
 Further reading: [QI-Digital Roadmap (2025)](https://www.qi-digital.de/fileadmin/user_upload/website/Roadmap/QID_Roadmap_V1.0_20251008_en.pdf), a collaborative initiative-wide report.
 
