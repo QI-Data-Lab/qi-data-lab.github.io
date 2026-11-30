@@ -1,0 +1,21 @@
+<section class="section section-tinted" id="publications" aria-labelledby="publications-title">
+  <div class="container">
+    <div class="section-heading">
+      <h2 id="publications-title">Publications</h2>
+    </div>
+    <ul class="publication-list">
+      {% for publication in site.data.publications %}
+      <li class="publication"{% if publication.anchor %} id="{{ publication.anchor | escape }}"{% endif %}>
+        <span class="publication-meta"><strong>{{ publication.year | escape }}</strong> {{ publication.type | escape }}</span>
+        <div>
+          <h3>{{ publication.title | escape }}</h3>
+          <p>{{ publication.authors | escape }}</p>
+          <p>{{ publication.venue | escape }}{% if publication.date %} · <time datetime="{{ publication.date | escape }}">{{ publication.date | date: "%-d %B" }}</time>{% endif %}{% if publication.detail %} · {{ publication.detail | escape }}{% endif %}</p>
+        </div>
+        <a class="publication-link" href="{{ publication.url | escape }}">{{ publication.link_text | escape }}</a>
+      </li>
+      {% endfor %}
+    </ul>
+    <p class="publication-resource"><a href="https://www.qi-digital.de/fileadmin/user_upload/website/Roadmap/QID_Roadmap_V1.0_20251008_en.pdf">QI-Digital Roadmap (PDF)</a></p>
+  </div>
+</section>
