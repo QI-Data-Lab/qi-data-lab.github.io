@@ -37,9 +37,14 @@ These are **research prototypes and outputs, not certified production services**
 
 **Research goal — Agentic QI:** connect these pillars so software agents can discover, interpret, verify and exchange quality evidence across trusted systems. This is a research direction, **not a claim that an autonomous production service has been deployed**.
 
-## Research and publications
+## Publications and conference contributions
 
-Selected public outputs, newest first. We distinguish journal publications, conference papers and conference abstracts.
+### MSE 2026 in Darmstadt
+
+- **Lecture D06.1, 1 October 2026.** Mehran Monavari. *Trust Stability in Digital Quality Infrastructure: A Information Theoretical Perspective for High-Frequency AI-Enabled Materials Ecosystems.* [DGM lecture record](https://dgm.inventum.de/app/medialibrary/show/eventItem/019c15c1-ab86-7168-9b20-7621bd04d8f1).
+- **Poster D03-1374, 30 September 2026.** Mehran Monavari. *Verifiable Credentials for Digital Quality Infrastructure: A Policy-Resolved Evidence-Graph Framework.* [DGM poster record](https://dgm.inventum.de/app/medialibrary/show/eventItem/019f1901-b487-724c-b580-13fc2471462f).
+
+### Selected publications
 
 1. **2026 · Journal article:** Johannes van de Kreeke, Michael Melzer, Mehran Monavari and Silke Richter. *The digital reference material document (DRMD): a new member of the DCC-based family of quality documents.* **Accreditation and Quality Assurance.** [DOI: 10.1007/s00769-026-01730-9](https://doi.org/10.1007/s00769-026-01730-9).
 2. **2025 · Conference paper:** Matthias Prellwitz, Claudia Koch, Silke Richter, Johannes van de Kreeke, Michael Melzer and Mehran Monavari. *The Digital Reference Material Document: From Paper Certificates to Interoperable Data Objects in Digital Quality Infrastructure.* **IMEKO TC6 / M4DConf 2025.** [Full paper (PDF)](https://www.imeko.org/publications/tc6-2025/IMEKO-TC6-2025-067.pdf).
@@ -49,13 +54,8 @@ Further reading: [QI-Digital Roadmap (2025)](https://www.qi-digital.de/fileadmin
 
 ## Where this work matters
 
-Our research is motivated by quality challenges across several application contexts:
-
-- **Additive manufacturing:** linking process and inspection data with digital evidence of quality.
-- **Hydrogen technology and technical assets:** making sensor information, condition monitoring and documentation traceable.
-- **Materials and digital product passports:** exchanging measured material properties, technical data and quality evidence across lifecycles.
-
-These are examples from the wider BAM and QI-Digital context; they do not imply that the lab runs every pilot in those areas.
+- **Reference material certificates.** DRMD structures the reported values and uncertainties. VC4QI demonstrates how a recipient can check issuer scope and assess a result against an acceptance rule.
+- **Digital product passports.** Material properties, test results and conformity evidence can be linked to a product and assessed for the recipient’s use.
 
 ## Explore and contribute
 
