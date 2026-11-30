@@ -1,0 +1,45 @@
+# Entries appear in the order below. Use YYYY-MM-DD in quotes for a full date.
+- year: 2026
+  type: Journal article
+  title: 'The digital reference material document (DRMD): a new member of the DCC-based family of quality documents'
+  authors: Johannes van de Kreeke, Michael Melzer, Mehran Monavari, Silke Richter
+  venue: Accreditation and Quality Assurance
+  url: https://doi.org/10.1007/s00769-026-01730-9
+  link_text: Journal article
+
+- year: 2026
+  type: Conference lecture
+  title: 'Trust Stability in Digital Quality Infrastructure: A Information Theoretical Perspective for High-Frequency AI-Enabled Materials Ecosystems'
+  authors: Mehran Monavari
+  venue: MSE 2026, Darmstadt
+  date: '2026-10-01'
+  detail: Session D06.1
+  url: https://dgm.inventum.de/app/medialibrary/show/eventItem/019c15c1-ab86-7168-9b20-7621bd04d8f1
+  link_text: DGM lecture record
+  anchor: mse-2026
+
+- year: 2026
+  type: Conference poster
+  title: 'Verifiable Credentials for Digital Quality Infrastructure: A Policy-Resolved Evidence-Graph Framework'
+  authors: Mehran Monavari
+  venue: MSE 2026, Darmstadt
+  date: '2026-09-30'
+  detail: Poster D03-1374
+  url: https://dgm.inventum.de/app/medialibrary/show/eventItem/019f1901-b487-724c-b580-13fc2471462f
+  link_text: DGM poster record
+
+- year: 2025
+  type: Conference paper
+  title: 'The Digital Reference Material Document: From Paper Certificates to Interoperable Data Objects in Digital Quality Infrastructure'
+  authors: Matthias Prellwitz, Claudia Koch, Silke Richter, Johannes van de Kreeke, Michael Melzer, Mehran Monavari
+  venue: IMEKO TC6 · M4DConf 2025
+  url: https://www.imeko.org/publications/tc6-2025/IMEKO-TC6-2025-067.pdf
+  link_text: Conference paper (PDF)
+
+- year: 2024
+  type: Conference abstract
+  title: 'Quality-X MVD: A Minimal Viable Dataspace for Quality Infrastructure'
+  authors: Mehran Monavari (presenting author), Matthias Prellwitz, Claudia Koch
+  venue: 4th International DCC Conference · Proceedings
+  url: https://oar.ptb.de/files/download/681c53eb53218de84f08e929
+  link_text: Conference abstract (PDF)
