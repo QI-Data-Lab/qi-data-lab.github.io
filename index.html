@@ -4,7 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
-  <meta name="description" content="BAM’s QI Data Lab researches digital quality infrastructure. Explore three research pillars, the DRMD schema, and the VC4QI demonstrators.">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+  <meta name="description" content="BAM’s QI Data Lab researches how organizations can read, share and verify quality evidence. Explore our research pillars, DRMD and VC4QI.">
   <title>QI Data Lab | Digital quality infrastructure research</title>
   <style>
     :root {
@@ -28,8 +30,8 @@
 
     h1, h2, h3, p, figure { margin: 0; }
     h1, h2, h3 { line-height: 1.18; }
-    h1 { font-size: clamp(2.5rem, 6.2vw, 4.15rem); letter-spacing: -.045em; }
-    h2 { font-size: clamp(1.8rem, 4vw, 2.65rem); letter-spacing: -.027em; }
+    h1 { font-size: clamp(1.85rem, 4.2vw, 2.55rem); letter-spacing: -.03em; }
+    h2 { font-size: clamp(1.48rem, 3vw, 2rem); letter-spacing: -.02em; }
     h3 { font-size: 1.24rem; }
     p { color: var(--muted); }
     a { color: var(--link); text-underline-offset: .22em; }
@@ -54,29 +56,11 @@
       align-items: center;
       justify-content: space-between;
       gap: 1.25rem;
-      min-height: 5rem;
-      padding-block: .8rem;
+      min-height: 4.5rem;
+      padding-block: .35rem;
     }
-    .brand {
-      display: inline-flex;
-      align-items: center;
-      gap: .7rem;
-      color: var(--navy);
-      text-decoration: none;
-      white-space: nowrap;
-    }
-    .brand-mark {
-      display: grid;
-      grid-template-columns: repeat(2, .55rem);
-      grid-auto-rows: .55rem;
-      gap: .18rem;
-      transform: rotate(-8deg);
-    }
-    .brand-mark span { border-radius: 1px; background: var(--navy); }
-    .brand-mark span:nth-child(1) { background: var(--cyan); }
-    .brand-mark span:nth-child(4) { background: var(--red); }
-    .brand strong { display: block; font-size: 1.125rem; line-height: 1.15; }
-    .brand small { display: block; margin-top: .12rem; color: var(--muted); font-size: .76rem; }
+    .brand { display: inline-flex; }
+    .brand img { display: block; width: clamp(10.75rem, 21vw, 13rem); height: auto; }
     .nav-links {
       display: flex;
       flex-wrap: wrap;
@@ -98,25 +82,23 @@
       cursor: pointer;
     }
 
-    .hero { padding-block: clamp(3.25rem, 6.5vw, 5rem); }
-    .hero h1 { max-width: 65rem; }
+    .hero { padding-block: clamp(1.15rem, 2.2vw, 1.7rem); }
     .hero h1::before {
       content: "";
       display: block;
-      width: 3.75rem;
-      height: .25rem;
-      margin-bottom: 1.4rem;
+      width: 2.4rem;
+      height: .2rem;
+      margin-bottom: .75rem;
       background: var(--red);
     }
-    .hero .lead { max-width: 48rem; margin-top: 1.2rem; font-size: clamp(1.12rem, 2.2vw, 1.35rem); }
-    .hero .definition { max-width: 45rem; margin-top: .8rem; }
-    .hero-actions, .project-links, .footer-links {
+    .hero p { max-width: 56rem; margin-top: .5rem; }
+    .hero .lead { color: var(--navy); font-size: 1.06rem; }
+    .project-links, .footer-links {
       display: flex;
       align-items: center;
       flex-wrap: wrap;
       gap: .7rem 1.35rem;
     }
-    .hero-actions { margin-top: 1.65rem; }
     .button {
       display: inline-flex;
       align-items: center;
@@ -130,12 +112,13 @@
       text-align: center;
       text-decoration: none;
     }
-    .button-primary { background: var(--navy); color: var(--white); }
     .button:hover { background: var(--wash); color: var(--navy); }
-    .button-primary:hover { border-color: var(--link); background: var(--link); color: var(--white); }
 
     .section { padding-block: clamp(2.8rem, 6vw, 4.8rem); border-top: 1px solid var(--line); }
     .section-tinted { background: var(--wash); }
+    .research-section { padding-block: clamp(1.15rem, 2.2vw, 1.7rem); }
+    .research-section .section-heading { margin-bottom: .7rem; }
+    .projects-section { padding-block: clamp(1.8rem, 4vw, 3rem); }
     .section-heading { max-width: 45rem; margin-bottom: 1.7rem; }
     .section-heading > p { margin-top: .65rem; }
     .pillar-grid, .project-grid, .case-grid, .context-grid { display: grid; gap: 1rem; }
@@ -152,12 +135,20 @@
       background: var(--white);
       overflow-wrap: anywhere;
     }
-    .pillar { border-top: .22rem solid var(--cyan); }
+    .pillar {
+      gap: .45rem;
+      padding: .8rem 1rem;
+      border-top: .19rem solid var(--cyan);
+      font-size: .95rem;
+      line-height: 1.52;
+    }
+    .pillar h3 { font-size: 1.08rem; }
     .pillar p, .project-card > p { flex: 1; }
     .pillar-links { display: flex; flex-wrap: wrap; gap: .4rem 1rem; margin-top: .15rem; }
     .pillar-links a, .project-links a { font-weight: 650; }
-    .research-goal { max-width: 55rem; margin-top: 1.75rem; }
-    .research-goal p { margin-top: .4rem; }
+    .research-goal { max-width: 59rem; margin-top: 1.15rem; }
+    .research-goal h3 { font-size: 1.08rem; }
+    .research-goal p { margin-top: .3rem; font-size: .95rem; }
     .project-card { border-top: .22rem solid var(--navy); }
     .project-card h3 { font-size: 1.65rem; }
     .project-card .project-name { flex: none; color: var(--navy); font-weight: 650; }
@@ -232,8 +223,7 @@
   <header class="site-header">
     <nav class="container nav" aria-label="Primary navigation">
       <a class="brand" href="#top">
-        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
-        <span><strong>QI Data Lab</strong><small>Research at BAM</small></span>
+        <img src="assets/qi-data-lab-logo.png" width="1200" height="414" alt="QI Data Lab at BAM">
       </a>
       <button class="mobile-toggle" id="mobile-toggle" type="button" aria-controls="nav-links" aria-expanded="false">Menu</button>
       <div class="nav-links" id="nav-links">
@@ -251,16 +241,12 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="container">
         <h1 id="hero-title">Digital quality infrastructure</h1>
-        <p class="lead">BAM’s QI Data Lab researches how to make quality information machine-readable, usable across systems and verifiable.</p>
-        <p class="definition">Quality infrastructure (QI) brings together metrology, standardization, conformity assessment, accreditation and market surveillance. Testing and calibration are examples of how it works in practice.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#work">Explore our research</a>
-          <a class="button" href="#projects">View flagship projects</a>
-        </div>
+        <p class="lead">How can a laboratory, manufacturer or regulator rely on a result from another organization? The QI Data Lab at BAM researches how to make evidence from calibration, reference materials and conformity assessment readable by software and usable across institutions.</p>
+        <p>A digital signature helps establish a document’s origin and integrity. To rely on the result, the recipient also needs to know what scope or permission covered the activity at the time, what evidence supports it, and which decision rule applies.</p>
       </div>
     </section>
 
-    <section class="section section-tinted" id="work" aria-labelledby="work-title">
+    <section class="section section-tinted research-section" id="work" aria-labelledby="work-title">
       <div class="container">
         <div class="section-heading">
           <h2 id="work-title">Three research pillars</h2>
@@ -268,7 +254,7 @@
         <div class="pillar-grid">
           <article class="pillar">
             <h3>Digital documents and vocabularies</h3>
-            <p>Define data models, shared terms, units and validation rules so software can interpret quality documents and standards.</p>
+            <p>Structure certificates, reports and reference data with shared terms, units and validation rules. This gives software a common interpretation of results, methods and uncertainties.</p>
             <div class="pillar-links">
               <a href="#drmd">Explore DRMD</a>
               <a href="https://www.qi-digital.de/en/smart-standards">Smart Standards</a>
@@ -276,7 +262,7 @@
           </article>
           <article class="pillar">
             <h3>Interoperable infrastructure and digital trust</h3>
-            <p>Study how organizations can exchange and verify evidence using credentials, data spaces, Asset Administration Shells and digital product passports.</p>
+            <p>Connect quality evidence across organizations and systems. We study how credentials can link a result to the relevant accreditation, scheme permissions and supporting records.</p>
             <div class="pillar-links">
               <a href="#vc4qi">Explore VC4QI</a>
               <a href="https://netzwerke.bam.de/Netzwerke/Content/EN/Standard-Articles/Networks/QI-Digital/quality-x.html">About Quality-X</a>
@@ -284,23 +270,23 @@
           </article>
           <article class="pillar">
             <h3>AI for traceable quality workflows</h3>
-            <p>Use AI to retrieve and extract information from technical documents while keeping sources visible and results reviewable by experts.</p>
+            <p>Extract information from technical documents and trace it back to the source. We study how AI can flag missing evidence and make its outputs easier for experts to review.</p>
             <div class="pillar-links">
               <a href="https://github.com/QI-Data-Lab/Evidence-Tracer">Explore Evidence Tracer</a>
             </div>
           </article>
         </div>
         <div class="research-goal">
-          <h3>Research direction: Agentic QI</h3>
-          <p>We study how software agents can find, interpret, verify and exchange quality evidence across systems, and how experts can review and oversee those steps.</p>
+          <h3>Agentic QI</h3>
+          <p>Across the three pillars, we study how software agents can find and use quality evidence checked against explicit rules. People can inspect the sources and verification steps. Experts handle unresolved questions about scope or evidence.</p>
         </div>
       </div>
     </section>
 
-    <section class="section" id="projects" aria-labelledby="projects-title">
+    <section class="section projects-section" id="projects" aria-labelledby="projects-title">
       <div class="container">
         <div class="section-heading">
-          <h2 id="projects-title">Flagship projects</h2>
+          <h2 id="projects-title">Research projects</h2>
         </div>
         <div class="project-grid">
           <article class="project-card" id="drmd" aria-labelledby="drmd-title">
@@ -316,7 +302,7 @@
           <article class="project-card" id="vc4qi" aria-labelledby="vc4qi-title">
             <h3 id="vc4qi-title">VC4QI</h3>
             <p class="project-name">Verifiable Credentials for Quality Infrastructure</p>
-            <p>VC4QI studies how verifiable credentials can support checks on the origin, integrity, issuer authority, scope and status of digital quality evidence.</p>
+            <p>VC4QI uses W3C Verifiable Credentials to link a result to the permissions and technical evidence behind it. The verifier can check the issuer, scope, timing and credential status for the intended use.</p>
             <p class="project-note">The research demos use fictional credentials.</p>
             <div class="project-links">
               <a class="button" href="https://qi-data-lab.github.io/VC4QI/demo/rm/">Open reference material demo</a>
@@ -328,7 +314,7 @@
         <figure class="reference-case" aria-labelledby="reference-case-title">
           <figcaption>
             <h3 id="reference-case-title">A reference material certificate</h3>
-            <p>Laboratories need both data they can import and a way to assess the evidence behind it. The two projects address these needs in the same use case.</p>
+            <p>A laboratory receives a certified value with a measurement uncertainty. It needs to import the data, check whether the producer was authorized to issue the result, and assess the result against its own acceptance rule.</p>
           </figcaption>
           <div class="case-grid">
             <div class="case-step">
@@ -337,7 +323,7 @@
             </div>
             <div class="case-step">
               <h4>VC4QI demonstrates evidence checks</h4>
-              <p>A verifier can check who issued a credential, what the issuer was authorized to attest and whether the credential is still valid.</p>
+              <p>The demo checks which scope entry covered the material, property, method and range when the result was produced. It applies the laboratory’s acceptance rule to the reported value and uncertainty.</p>
             </div>
           </div>
         </figure>
@@ -409,7 +395,8 @@
       <div class="container">
         <div class="section-heading">
           <h2 id="about-title">About the QI Data Lab</h2>
-          <p>The QI Data Lab is a research team at the Bundesanstalt für Materialforschung und -prüfung (BAM) in Berlin. Its work contributes to BAM’s activities in QI-Digital, a platform for the digital transformation of quality infrastructure.</p>
+          <p>The QI Data Lab is a research team at the Bundesanstalt für Materialforschung und -prüfung (BAM) in Berlin. Its work contributes to BAM’s activities in QI-Digital.</p>
+          <p>Quality infrastructure (QI) brings together metrology, standardization, conformity assessment, accreditation and market surveillance. Our infrastructure research also considers how quality evidence can be exchanged and reused in data spaces, Asset Administration Shells and digital product passports.</p>
         </div>
         <div class="about-links">
           <a href="https://bam.de/en/topics/digital-materials-research/qi-digital">QI-Digital at BAM (English)</a>
