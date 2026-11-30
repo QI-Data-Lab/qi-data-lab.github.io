@@ -74,6 +74,7 @@ This repository contains the source of [qi-data-lab.github.io](https://qi-data-l
 | `index.html` | Entire website: semantic HTML, responsive CSS, and a small mobile-navigation script |
 | `.nojekyll` | Disables the default Jekyll processing of GitHub Pages |
 | `README.md` | Group overview and website maintenance guidance |
+| `assets/` | QI Data Lab logo and browser icons |
 
 The website is **buildless**. It does not require Node.js, a static-site generator, a database, external fonts or client-side tracking.
 
