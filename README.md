@@ -1,6 +1,6 @@
 # QI Data Lab
 
-**Three research pillars toward Agentic QI: digital documents and vocabularies, infrastructure, and AI.**
+**Three research pillars toward Agentic QI: digital documents and vocabularies, interoperable infrastructure and digital trust, and AI for traceable quality workflows.**
 
 [**Website**](https://qi-data-lab.github.io/) · [**All repositories**](https://github.com/orgs/QI-Data-Lab/repositories) · [**QI-Digital at BAM**](https://bam.de/en/topics/digital-materials-research/qi-digital) · [QI-Digital platform](https://www.qi-digital.de/)
 
@@ -12,12 +12,12 @@ Quality infrastructure connects measurements, testing, standards, conformity ass
 
 ## Start here: two featured projects
 
-These are direct links to our code and tools. You do not need to visit the website first.
+The project overviews explain the research and link to the schema, examples and demonstrators.
 
 | Project | What it offers | Explore |
 | --- | --- | --- |
-| **DRMD** — Digital Reference Material Document | XML schema, examples, rendering, validation and editor tooling for structured reference-material information. | [DRMD repository](https://github.com/QI-Data-Lab/DRMD) |
-| **VC4QI** — Verifiable Credentials for Quality Infrastructure | Research framework and demonstrator for examining issuer authority, credential status, trust chains and verification decisions. | [VC4QI repository](https://github.com/QI-Data-Lab/VC4QI) · [Live browser demo](https://qi-data-lab.github.io/VC4QI/demo/) |
+| **DRMD** — Digital Reference Material Document | XML schema, Schematron rules and examples for reference material certificates and product information sheets. | [DRMD overview](https://qi-data-lab.github.io/#drmd) · [Schema and rules](https://github.com/QI-Data-Lab/drmd-schema) |
+| **VC4QI** — Verifiable Credentials for Quality Infrastructure | Research framework and demonstrator for examining issuer authority, credential status, trust chains and verification decisions. | [VC4QI overview](https://qi-data-lab.github.io/#vc4qi) · [Reference material demo](https://qi-data-lab.github.io/VC4QI/demo/rm/) |
 
 ### Also explore
 
@@ -31,9 +31,9 @@ These are **research prototypes and outputs, not certified production services**
 
 | Pillar | Focus | Open work and reference points |
 | --- | --- | --- |
-| **1 · Digital documents & vocabularies** | Machine-readable certificates and reference-material documents, metrology vocabularies, units, semantics, validation and machine-actionable standards. | [DRMD](https://github.com/QI-Data-Lab/DRMD) · [Smart Standards](https://www.qi-digital.de/en/smart-standards) |
-| **2 · Infrastructure** | Asset Administration Shells (AAS), digital product and material passports (DPP), federated data spaces such as Quality-X, and verifiable credentials for exchanging and checking evidence. | [VC4QI](https://github.com/QI-Data-Lab/VC4QI) · [Quality-X context](https://netzwerke.bam.de/Netzwerke/Content/EN/Standard-Articles/Networks/QI-Digital/quality-x.html) |
-| **3 · AI** | Document understanding, information extraction, evidence-grounded retrieval, source tracing, agent orchestration, schema checks and human review. | [Evidence Tracer](https://github.com/QI-Data-Lab/Evidence-Tracer) |
+| **1 · Digital documents & vocabularies** | Machine-readable certificates and reference-material documents, metrology vocabularies, units, semantics, validation and machine-actionable standards. | [DRMD](https://qi-data-lab.github.io/#drmd) · [Smart Standards](https://www.qi-digital.de/en/smart-standards) |
+| **2 · Interoperable infrastructure and digital trust** | Asset Administration Shells (AAS), digital product and material passports (DPP), federated data spaces such as Quality-X, and verifiable credentials for exchanging and checking evidence. | [VC4QI](https://qi-data-lab.github.io/#vc4qi) · [Quality-X context](https://netzwerke.bam.de/Netzwerke/Content/EN/Standard-Articles/Networks/QI-Digital/quality-x.html) |
+| **3 · AI for traceable quality workflows** | Document understanding, information extraction, evidence-grounded retrieval, source tracing, agent orchestration, schema checks and human review. | [Evidence Tracer](https://github.com/QI-Data-Lab/Evidence-Tracer) |
 
 **Research goal — Agentic QI:** connect these pillars so software agents can discover, interpret, verify and exchange quality evidence across trusted systems. This is a research direction, **not a claim that an autonomous production service has been deployed**.
 
@@ -59,7 +59,7 @@ These are examples from the wider BAM and QI-Digital context; they do not imply 
 
 ## Explore and contribute
 
-- **Want to try something?** Start with the [VC4QI browser demo](https://qi-data-lab.github.io/VC4QI/demo/) or explore the [DRMD repository](https://github.com/QI-Data-Lab/DRMD).
+- **Want to try something?** Start with the [VC4QI reference material demo](https://qi-data-lab.github.io/VC4QI/demo/rm/) or explore the [DRMD examples](https://github.com/QI-Data-Lab/drmd-schema/tree/main/examples).
 - **Want to inspect or contribute code?** Read the documentation, issues and contribution guidance in the [individual repositories](https://github.com/orgs/QI-Data-Lab/repositories).
 - **Looking for institutional context?** See [QI-Digital at BAM](https://bam.de/en/topics/digital-materials-research/qi-digital) and the [QI-Digital platform](https://www.qi-digital.de/).
 
@@ -94,7 +94,7 @@ To review publishing progress, visit **Settings → Pages** in this repository o
 
 ### Design
 
-The site uses a **BAM-inspired palette** of dark blue (`#001F33`), cyan (`#009EE3`) and red (`#D40F14`) for a recognizable research context while retaining an independent QI Data Lab identity. **No BAM logo is used.** The illustrative diagrams are original web elements, not institutional marks.
+The site uses BAM’s navy (`#001F33`), cyan (`#009EE3`) and red (`#D40F14`) on light backgrounds. The QI Data Lab mark identifies the research site.
 
 ## Contributing and contact
 
