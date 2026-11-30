@@ -6,8 +6,8 @@
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
-  <meta name="description" content="BAM’s QI Data Lab researches how organizations can read, share and verify quality evidence. Explore our research pillars, DRMD and VC4QI.">
-  <title>QI Data Lab | Digital quality infrastructure research</title>
+  <meta name="description" content="Toward Agentic QI. Explore how BAM’s QI Data Lab researches machine-readable, verifiable quality evidence, including DRMD, VC4QI and our MSE 2026 contributions.">
+  <title>QI Data Lab | Toward Agentic QI</title>
   <style>
     :root {
       --navy: #001f33;
@@ -82,7 +82,13 @@
       cursor: pointer;
     }
 
-    .hero { padding-block: clamp(1.15rem, 2.2vw, 1.7rem); }
+    .hero { padding-block: clamp(1rem, 1.8vw, 1.6rem); }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+      gap: clamp(1rem, 4vw, 3rem);
+      align-items: center;
+    }
     .hero h1::before {
       content: "";
       display: block;
@@ -93,6 +99,26 @@
     }
     .hero p { max-width: 56rem; margin-top: .5rem; }
     .hero .lead { color: var(--navy); font-size: 1.06rem; }
+    .hero-updates { display: inline-block; margin-top: .65rem; font-weight: 650; }
+    .hero-example {
+      padding: .95rem 1.1rem;
+      border-left: .22rem solid var(--cyan);
+      border-radius: .2rem;
+      background: var(--navy);
+      color: var(--white);
+    }
+    .hero-example h2 { font-size: 1.05rem; letter-spacing: normal; }
+    .hero-steps { margin: .5rem 0 0; padding: 0; list-style: none; }
+    .hero-steps li {
+      display: grid;
+      grid-template-columns: 3.5rem minmax(0, 1fr);
+      gap: .5rem;
+      padding-block: .3rem;
+      font-size: .91rem;
+      line-height: 1.4;
+    }
+    .hero-steps li + li { border-top: 1px solid #476173; }
+    .hero-steps strong { color: #9de1ff; }
     .project-links, .footer-links {
       display: flex;
       align-items: center;
@@ -121,8 +147,8 @@
     .projects-section { padding-block: clamp(1.8rem, 4vw, 3rem); }
     .section-heading { max-width: 45rem; margin-bottom: 1.7rem; }
     .section-heading > p { margin-top: .65rem; }
-    .pillar-grid, .project-grid, .case-grid, .context-grid { display: grid; gap: 1rem; }
-    .pillar-grid, .context-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .pillar-grid, .project-grid, .case-grid { display: grid; gap: 1rem; }
+    .pillar-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     .project-grid, .case-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .pillar, .project-card {
       display: flex;
@@ -146,9 +172,6 @@
     .pillar p, .project-card > p { flex: 1; }
     .pillar-links { display: flex; flex-wrap: wrap; gap: .4rem 1rem; margin-top: .15rem; }
     .pillar-links a, .project-links a { font-weight: 650; }
-    .research-goal { max-width: 59rem; margin-top: 1.15rem; }
-    .research-goal h3 { font-size: 1.08rem; }
-    .research-goal p { margin-top: .3rem; font-size: .95rem; }
     .project-card { border-top: .22rem solid var(--navy); }
     .project-card h3 { font-size: 1.65rem; }
     .project-card .project-name { flex: none; color: var(--navy); font-weight: 650; }
@@ -156,7 +179,6 @@
     .project-links { margin-top: .25rem; }
 
     .reference-case {
-      margin-top: 2rem;
       padding: clamp(1.15rem, 3vw, 1.8rem);
       border: 1px solid var(--line);
       border-radius: .2rem;
@@ -189,12 +211,14 @@
     }
     .publication-meta { color: var(--muted); font-size: .91rem; }
     .publication-meta strong { display: block; color: var(--navy); }
-    .publication h3 { margin: 0 0 .35rem; font-size: 1.05rem; }
+    .publication h3, .publication h4 { margin: 0 0 .35rem; font-size: 1.05rem; line-height: 1.3; }
     .publication p { font-size: .95rem; }
     .publication-link { font-weight: 650; }
     .publication-resource { margin-top: 1.1rem; }
-    .context-grid article { border-top: 1px solid var(--line); padding-top: 1rem; }
-    .context-grid article p { margin-top: .5rem; }
+    .conference-heading { margin-bottom: .65rem; }
+    .conference-list { margin-bottom: 1.7rem; }
+    .application-note { margin-top: 1.3rem; max-width: 48rem; }
+    .application-note p { margin-top: .4rem; }
     .about-links { display: flex; flex-wrap: wrap; gap: .5rem 1.3rem; }
     .site-footer { border-top: 1px solid var(--line); padding-block: 1.3rem; background: var(--wash); }
     .footer-grid { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .65rem 1.5rem; }
@@ -206,7 +230,7 @@
       .nav-links a { display: inline-flex; align-items: center; min-height: 2.75rem; }
       .nav-enhanced .mobile-toggle { display: block; margin-left: auto; }
       .nav-enhanced .nav-links:not(.open) { display: none; }
-      .pillar-grid, .context-grid { grid-template-columns: 1fr; }
+      .hero-grid, .pillar-grid { grid-template-columns: 1fr; }
       .publication { grid-template-columns: 7rem minmax(0, 1fr); }
       .publication-link { grid-column: 2; }
     }
@@ -230,8 +254,8 @@
         <a href="#work">Research</a>
         <a href="#drmd">DRMD</a>
         <a href="#vc4qi">VC4QI</a>
-        <a href="#publications">Publications</a>
         <a href="#applications">Applications</a>
+        <a href="#publications">Publications</a>
         <a href="#about">About</a>
       </div>
     </nav>
@@ -239,10 +263,21 @@
 
   <main id="main-content" tabindex="-1">
     <section class="hero" aria-labelledby="hero-title">
-      <div class="container">
-        <h1 id="hero-title">Digital quality infrastructure</h1>
-        <p class="lead">How can a laboratory, manufacturer or regulator rely on a result from another organization? The QI Data Lab at BAM researches how to make evidence from calibration, reference materials and conformity assessment readable by software and usable across institutions.</p>
-        <p>A digital signature helps establish a document’s origin and integrity. To rely on the result, the recipient also needs to know what scope or permission covered the activity at the time, what evidence supports it, and which decision rule applies.</p>
+      <div class="container hero-grid">
+        <div>
+          <h1 id="hero-title">Toward Agentic QI</h1>
+          <p class="lead">The QI Data Lab at BAM researches how people and software can read, verify and reuse quality evidence across organizations.</p>
+          <p>We study how software agents can find evidence, show how it was checked and flag questions that need expert judgment.</p>
+          <a class="hero-updates" href="#mse-2026">MSE 2026 contributions</a>
+        </div>
+        <aside class="hero-example" aria-labelledby="hero-example-title">
+          <h2 id="hero-example-title">From a certificate to a decision</h2>
+          <ul class="hero-steps">
+            <li><strong>Read</strong><span>Identify the result, unit and uncertainty.</span></li>
+            <li><strong>Verify</strong><span>Check the issuer, scope and supporting evidence.</span></li>
+            <li><strong>Assess</strong><span>Apply the acceptance rule for the intended use.</span></li>
+          </ul>
+        </aside>
       </div>
     </section>
 
@@ -276,10 +311,6 @@
             </div>
           </article>
         </div>
-        <div class="research-goal">
-          <h3>Agentic QI</h3>
-          <p>Across the three pillars, we study how software agents can find and use quality evidence checked against explicit rules. People can inspect the sources and verification steps. Experts handle unresolved questions about scope or evidence.</p>
-        </div>
       </div>
     </section>
 
@@ -311,6 +342,14 @@
             </div>
           </article>
         </div>
+      </div>
+    </section>
+
+    <section class="section" id="applications" aria-labelledby="applications-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="applications-title">Applications</h2>
+        </div>
         <figure class="reference-case" aria-labelledby="reference-case-title">
           <figcaption>
             <h3 id="reference-case-title">A reference material certificate</h3>
@@ -327,14 +366,39 @@
             </div>
           </div>
         </figure>
+        <article class="application-note">
+          <h3>Digital product passports</h3>
+          <p>A product passport can link to material properties, test results and conformity evidence. Those records need enough context for a recipient to match them to the product and assess their relevance.</p>
+        </article>
       </div>
     </section>
 
     <section class="section section-tinted" id="publications" aria-labelledby="publications-title">
       <div class="container">
         <div class="section-heading">
-          <h2 id="publications-title">Selected publications</h2>
+          <h2 id="publications-title">Publications and conference contributions</h2>
         </div>
+        <section id="mse-2026" aria-labelledby="mse-title">
+          <h3 class="conference-heading" id="mse-title">MSE 2026 · Darmstadt</h3>
+          <ul class="publication-list conference-list">
+            <li class="publication">
+              <span class="publication-meta"><strong>Lecture</strong> D06.1</span>
+              <div>
+                <h4>Trust Stability in Digital Quality Infrastructure: A Information Theoretical Perspective for High-Frequency AI-Enabled Materials Ecosystems</h4>
+                <p>Mehran Monavari · <time datetime="2026-10-01">1 October 2026</time></p>
+              </div>
+              <a class="publication-link" href="https://dgm.inventum.de/app/medialibrary/show/eventItem/019c15c1-ab86-7168-9b20-7621bd04d8f1">DGM lecture record</a>
+            </li>
+            <li class="publication">
+              <span class="publication-meta"><strong>Poster</strong> D03-1374</span>
+              <div>
+                <h4>Verifiable Credentials for Digital Quality Infrastructure: A Policy-Resolved Evidence-Graph Framework</h4>
+                <p>Mehran Monavari · <time datetime="2026-09-30">30 September 2026</time></p>
+              </div>
+              <a class="publication-link" href="https://dgm.inventum.de/app/medialibrary/show/eventItem/019f1901-b487-724c-b580-13fc2471462f">DGM poster record</a>
+            </li>
+          </ul>
+        </section>
         <ul class="publication-list">
           <li class="publication">
             <span class="publication-meta"><strong>2026</strong> Journal article</span>
@@ -365,29 +429,6 @@
           </li>
         </ul>
         <p class="publication-resource"><a href="https://www.qi-digital.de/fileadmin/user_upload/website/Roadmap/QID_Roadmap_V1.0_20251008_en.pdf">QI-Digital Roadmap (PDF)</a></p>
-      </div>
-    </section>
-
-    <section class="section" id="applications" aria-labelledby="applications-title">
-      <div class="container">
-        <div class="section-heading">
-          <h2 id="applications-title">Application areas</h2>
-          <p>Practical work at BAM and across QI-Digital informs the lab’s research on reusable quality evidence.</p>
-        </div>
-        <div class="context-grid">
-          <article>
-            <h3>Additive manufacturing</h3>
-            <p>Connect process and inspection information with reusable quality evidence.</p>
-          </article>
-          <article>
-            <h3>Hydrogen technology and technical assets</h3>
-            <p>Make sensor information, condition monitoring and technical documentation traceable.</p>
-          </article>
-          <article>
-            <h3>Digital product passports and material data</h3>
-            <p>Make material properties, test results and conformity evidence available across product lifecycles.</p>
-          </article>
-        </div>
       </div>
     </section>
 
