@@ -16,7 +16,7 @@ The project overviews explain the research and link to the schema, examples and 
 
 | Project | What it offers | Explore |
 | --- | --- | --- |
-| **DRMD** — Digital Reference Material Document | XML schema, Schematron rules and examples for reference material certificates and product information sheets. | [DRMD overview](https://qi-data-lab.github.io/#drmd) · [Schema and rules](https://github.com/QI-Data-Lab/drmd-schema) |
+| **DRMD** — Digital Reference Material Document | XML schema, Schematron rules and examples for reference material certificates and product information sheets. | [DRMD overview](https://qi-data-lab.github.io/#drmd) · [DRMD generator](https://qi-data-lab.github.io/drmd-generator/) · [Schema and rules](https://github.com/QI-Data-Lab/drmd-schema) |
 | **VC4QI** — Verifiable Credentials for Quality Infrastructure | Research framework and demonstrator for examining issuer authority, credential status, trust chains and verification decisions. | [VC4QI overview](https://qi-data-lab.github.io/#vc4qi) · [Reference material demo](https://qi-data-lab.github.io/VC4QI/demo/rm/) |
 
 ### Also explore
@@ -48,7 +48,7 @@ See the [publications list](https://qi-data-lab.github.io/#publications) for jou
 
 ## Explore and contribute
 
-- **Want to try something?** Start with the [VC4QI reference material demo](https://qi-data-lab.github.io/VC4QI/demo/rm/) or explore the [DRMD examples](https://github.com/QI-Data-Lab/drmd-schema/tree/main/examples).
+- **Want to try something?** Start with the [DRMD generator](https://qi-data-lab.github.io/drmd-generator/), the [VC4QI reference material demo](https://qi-data-lab.github.io/VC4QI/demo/rm/) or explore the [DRMD examples](https://github.com/QI-Data-Lab/drmd-schema/tree/main/examples).
 - **Want to inspect or contribute code?** Read the documentation, issues and contribution guidance in the [individual repositories](https://github.com/orgs/QI-Data-Lab/repositories).
 - **Looking for institutional context?** See [QI-Digital at BAM](https://bam.de/en/topics/digital-materials-research/qi-digital) and the [QI-Digital platform](https://www.qi-digital.de/).
 
