@@ -1,27 +1,20 @@
-<section class="section" id="applications" aria-labelledby="applications-title">
-  <div class="container">
-    <div class="section-heading">
-      <h2 id="applications-title">Applications</h2>
-    </div>
-    <figure class="reference-case" aria-labelledby="reference-case-title">
-      <figcaption>
-        <h3 id="reference-case-title">A reference material certificate</h3>
-        <p>A laboratory receives a certified value with a measurement uncertainty. It needs to import the data, check whether the producer was authorized to issue the result, and assess the result against its own acceptance rule.</p>
-      </figcaption>
-      <div class="case-grid">
-        <div class="case-step">
-          <h4>DRMD structures the certificate data</h4>
-          <p>Laboratory software can read values, units, uncertainties and instructions for use.</p>
-        </div>
-        <div class="case-step">
-          <h4>VC4QI demonstrates evidence checks</h4>
-          <p>The demo checks which scope entry covered the material, property, method and range when the result was produced. It applies the laboratory’s acceptance rule to the reported value and uncertainty.</p>
-        </div>
+<section class="sec" id="applications" aria-labelledby="apps-title">
+  <div class="wrap decide">
+    <div>
+      <div class="sec-head" data-reveal>
+        <span class="label">Applications</span>
+        <h2 id="apps-title">From a certificate to a decision</h2>
+        <p>Software reads the result, checks who was authorized to issue it, and applies the recipient’s own rule for the intended use.</p>
       </div>
-    </figure>
-    <article class="application-note">
-      <h3>Digital product passports</h3>
-      <p>A product passport can link to material properties, test results and conformity evidence. Those records need enough context for a recipient to match them to the product and assess their relevance.</p>
-    </article>
+      <div class="cases">
+        <article class="case" data-reveal style="--d:.05s"><img src="assets/ill/brass-disc.webp" alt=""><div><h3>A reference material certificate</h3><p>DRMD structures the certified value and its uncertainty. VC4QI checks which scope entry covered the material, property, method and range, and applies the laboratory’s acceptance rule.</p><a class="go" href="#film-rm">Watch the reference material film</a></div></article>
+        <article class="case" data-reveal style="--d:.15s"><img src="assets/ill/passport-phone.webp" alt=""><div><h3>Digital product passports</h3><p>A passport links material properties, test results and conformity evidence, with enough context to match them to the product. The GS mark film is a research example of this case.</p><a class="go" href="#film-gs">Watch the GS mark film</a></div></article>
+      </div>
+    </div>
+    <div class="tree" data-reveal style="--d:.1s" role="img" aria-label="The verifier's two questions. First: can it establish the facts? If not, the answer is not established. Second: do the facts support the claim? Then the answer is accept or reject.">
+      <span class="label">The verifier’s two questions</span>
+      <div class="q-row"><div class="q"><span>1</span>Can it establish the facts?</div><span class="pill no">no → not established</span></div>
+      <div class="q-row"><div class="q"><span>2</span>Do the facts support the claim?</div><div class="q-out"><span class="pill yes">yes → accept</span><span class="pill rej">no → reject</span></div></div>
+    </div>
   </div>
 </section>

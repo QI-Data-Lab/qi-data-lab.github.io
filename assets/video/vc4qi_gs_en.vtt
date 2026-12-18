@@ -1,0 +1,155 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.704
+VC4QI, Verifiable Credentials for Quality Infrastructure, is a research project of the QI Data Lab at BAM.
+
+00:00:09.204 --> 00:00:13.257
+It makes the trust behind a certificate something a computer can check.
+
+00:00:13.757 --> 00:00:26.408
+Every day we rely on results that someone else produced: a calibrated instrument, a certified reference value, or the GS mark on a hair dryer, Germany's mark for tested product safety.
+
+00:00:26.908 --> 00:00:28.359
+Let's follow one of them.
+
+00:00:28.859 --> 00:00:33.360
+This hair dryer carries the GS mark, which stands for tested safety.
+
+00:00:33.860 --> 00:00:43.674
+Unlike the CE marking, which the manufacturer declares itself, the GS mark is awarded by an independent body that has tested the model.
+
+00:00:44.174 --> 00:00:55.459
+In the future, the hair dryer will also have a digital product passport: scan the QR code on its box, and see its model, its maker, its technical data and its marks.
+
+00:00:55.959 --> 00:00:58.242
+But why should you believe the mark?
+
+00:00:58.842 --> 00:01:12.922
+The answer is quality infrastructure: the system of organisations, policies, laws and practices that supports the quality, safety and environmental soundness of goods, services and processes.
+
+00:01:13.422 --> 00:01:16.344
+It has five parts, and each has its own actors.
+
+00:01:16.844 --> 00:01:24.994
+Metrology makes measurements comparable worldwide, back to the SI units; in Germany, this is the task of PTB.
+
+00:01:25.494 --> 00:01:42.816
+Standardisation sets the rules: ISO and IEC worldwide, CEN and CENELEC in Europe, and DIN and DKE in Germany publish standards, such as EN IEC 60335 for the safety of household appliances.
+
+00:01:43.316 --> 00:01:53.002
+Accreditation confirms that an organisation is competent to work to those standards; in Germany, this is DAkkS, the national accreditation body.
+
+00:01:53.502 --> 00:02:10.739
+Conformity assessment is the work itself: testing, calibration, certification, such as the GS mark for product safety, and producing reference materials; BAM, for example, calibrates instruments as a service and produces reference materials.
+
+00:02:11.239 --> 00:02:17.703
+And market surveillance authorities check the products that are on sale, and whether their marks are used rightly.
+
+00:02:18.203 --> 00:02:24.390
+Today, you believe the mark because a GS body tested the model and inspected the factory.
+
+00:02:24.890 --> 00:02:35.748
+You trust that body because DAkkS has accredited it, and because ZLS, the central safety authority of the German states, has authorized it to award the GS mark.
+
+00:02:36.248 --> 00:02:45.336
+That chain of trust already exists, but it lives on paper, and checking it means reading documents, checking published lists and making phone calls.
+
+00:02:45.836 --> 00:02:54.263
+Quality infrastructure is becoming digital, with digital certificates and online registers, and soon with digital product passports.
+
+00:02:54.763 --> 00:03:02.251
+But each of them stands alone: software can read one document, but it cannot follow why that document should be trusted.
+
+00:03:02.751 --> 00:03:10.474
+A verifiable credential is a digital statement that anyone can check; it is an open W3C standard.
+
+00:03:10.974 --> 00:03:17.928
+Three roles take part: an issuer signs it, a holder keeps it and passes it on, and a verifier checks it.
+
+00:03:18.428 --> 00:03:29.522
+Here, the GS body issues the certificate, the manufacturer holds it, and whoever relies on it, such as a retailer or a market surveillance officer, verifies it.
+
+00:03:30.022 --> 00:03:49.115
+Inside, the credential has fields: the issuer; the subject, here the hair dryer model; the claim, that it may carry the GS mark; when it is valid, here for five years; where to check whether it has been withdrawn; and the evidence it rests on, the type examination and the factory inspection.
+
+00:03:49.615 --> 00:03:57.636
+At the bottom is the proof: the issuer's digital signature over all the other fields, so that nothing can be changed unnoticed.
+
+00:03:58.136 --> 00:04:00.931
+So is a valid signature enough to trust the mark?
+
+00:04:01.531 --> 00:04:07.974
+Anyone can create a key and sign a mark credential of their own, and that signature checks out just as well.
+
+00:04:08.474 --> 00:04:13.359
+A signature tells you who signed, but not whether they were allowed to award this mark.
+
+00:04:13.859 --> 00:04:25.400
+With VC4QI, every link of the chain of trust becomes a credential of its own; for the GS mark, this is a research example of one possible application.
+
+00:04:25.900 --> 00:04:30.316
+DAkkS accredits the GS body for household appliances and toys.
+
+00:04:30.816 --> 00:04:42.998
+ZLS issues the authorization: the GS body is its subject and holder, and it says that the body may award the GS mark, here for household appliances only.
+
+00:04:43.498 --> 00:04:51.775
+Under its accreditation, the GS body examines the hair dryer model and inspects the factory, wherever in the world it is.
+
+00:04:52.275 --> 00:04:59.422
+On that evidence it issues the GS certificate, which needs both the accreditation and the authorization.
+
+00:04:59.922 --> 00:05:05.426
+Under that certificate, the manufacturer issues a mark credential for each unit it makes.
+
+00:05:05.926 --> 00:05:11.280
+And in the future, the unit's product passport will cite that mark credential as evidence.
+
+00:05:11.780 --> 00:05:21.252
+In its terms of use, each credential names the credential it was issued under, together with a digital fingerprint of that credential's exact content.
+
+00:05:21.752 --> 00:05:26.702
+Change a single digit anywhere in the chain, and the fingerprint no longer matches.
+
+00:05:27.202 --> 00:05:33.004
+The verifier then walks up the chain, link by link, like a window moving from card to card.
+
+00:05:33.504 --> 00:05:40.203
+For each link it checks the signature, whether the credential is still valid, and whether it really covers the claim.
+
+00:05:40.703 --> 00:05:48.042
+At the GS certificate the path splits: one window goes up to the accreditation, the other to the authorization.
+
+00:05:48.542 --> 00:05:55.966
+It stops at roots that the verifier has chosen to trust, DAkkS and ZLS, never at ones the passport suggests.
+
+00:05:56.466 --> 00:05:59.580
+For every claim, the verifier asks two questions.
+
+00:06:00.080 --> 00:06:04.944
+First, can it establish the facts? If it cannot, the answer is not established.
+
+00:06:05.444 --> 00:06:10.244
+Second, do the facts support the claim? Then the answer is accept, or reject.
+
+00:06:10.744 --> 00:06:13.795
+Here are three cases, checked against the same chain.
+
+00:06:14.295 --> 00:06:22.210
+Both the accreditation and the authorization cover household appliances, so the hair dryer's certificate is accepted.
+
+00:06:22.710 --> 00:06:34.720
+A certificate for a toy from the same GS body is rejected: its accreditation covers toys, but its authorization to award the GS mark does not, and both are needed.
+
+00:06:35.220 --> 00:06:43.071
+Trust can also change: if the GS body withdraws the certificate, the same check on the same passport now says no.
+
+00:06:43.571 --> 00:06:45.939
+The mark on the hair dryer has not changed.
+
+00:06:46.439 --> 00:06:52.370
+What has changed is that a computer can now check, automatically, everything that stands behind it.
+
+00:06:52.870 --> 00:06:57.392
+You can try all of this yourself in the demonstrator of VC4QI.
+
