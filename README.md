@@ -17,7 +17,7 @@ The project overviews explain the research and link to the schema, examples and 
 | Project | What it offers | Explore |
 | --- | --- | --- |
 | **DRMD** — Digital Reference Material Document | XML schema, Schematron rules and examples for reference material certificates and product information sheets. | [DRMD overview](https://qi-data-lab.github.io/#drmd) · [DRMD generator](https://qi-data-lab.github.io/drmd-generator/) · [Schema and rules](https://github.com/QI-Data-Lab/drmd-schema) |
-| **VC4QI** — Verifiable Credentials for Quality Infrastructure | Research framework and demonstrator for examining issuer authority, credential status, trust chains and verification decisions. | [VC4QI overview](https://qi-data-lab.github.io/#vc4qi) · [Reference material demo](https://qi-data-lab.github.io/VC4QI/demo/rm/) |
+| **VC4QI** — Verifiable Credentials for Quality Infrastructure | Research framework and demonstrator for examining issuer authority, credential status, trust chains and verification decisions. | [VC4QI overview](https://qi-data-lab.github.io/#vc4qi) · [Reference material demo](https://qi-data-lab.github.io/VC4QI/demo/rm/) · [Explainer films](https://qi-data-lab.github.io/#films) |
 
 ### Also explore
 
@@ -64,9 +64,15 @@ This repository contains the source of [qi-data-lab.github.io](https://qi-data-l
 | Homepage introduction | [`_includes/intro.html`](_includes/intro.html) |
 | Research pillars | [`_includes/research.html`](_includes/research.html) |
 | DRMD and VC4QI project cards | [`_includes/projects.html`](_includes/projects.html) |
+| VC4QI explainer films (text, durations, links) | [`_includes/films.html`](_includes/films.html) |
+| Film files: MP4, WebVTT captions and poster JPG | [`assets/video/`](assets/video/) (also used by the VC4QI landing page at `/VC4QI/`) |
 | Application examples | [`_includes/applications.html`](_includes/applications.html) |
 | About text, navigation, or footer | [`_includes/about.html`](_includes/about.html), [`_includes/header.html`](_includes/header.html), or [`_includes/footer.html`](_includes/footer.html) |
-| Page layout, styles, or mobile menu behavior | [`index.html`](index.html), [`assets/site.css`](assets/site.css), or [`assets/navigation.js`](assets/navigation.js) |
+| Page layout, styles, mobile menu, or caption toggles | [`index.html`](index.html), [`assets/site.css`](assets/site.css), [`assets/navigation.js`](assets/navigation.js), or [`assets/films.js`](assets/films.js) |
+
+### Replace a film
+
+Copy the new `vc4qi_<rm|gs>_en.mp4` and `.vtt` into `assets/video/` under the same names. Make the poster from a frame that shows the verifier checking the chain, not the title card, for example `ffmpeg -ss 400 -i vc4qi_rm_en.mp4 -frames:v 1 -vf scale=1280:-1 -q:v 4 vc4qi_rm_en.jpg`. Update the duration in `_includes/films.html`. Keep each file under GitHub's 100 MB limit, and keep the GS film's description framed as a research example with a fictional GS body, manufacturer and product.
 
 ### Add a publication
 

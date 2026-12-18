@@ -1,0 +1,158 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:08.704
+VC4QI, Verifiable Credentials for Quality Infrastructure, is a research project of the QI Data Lab at BAM.
+
+00:00:09.204 --> 00:00:13.257
+It makes the trust behind a certificate something a computer can check.
+
+00:00:13.757 --> 00:00:26.408
+Every day we rely on results that someone else produced: a calibrated instrument, a certified reference value, or the GS mark on a hair dryer, Germany's mark for tested product safety.
+
+00:00:26.908 --> 00:00:28.359
+Let's follow one of them.
+
+00:00:28.859 --> 00:00:39.718
+This brass disc is BAM-M375a, a certified reference material made by BAM, and laboratories use it to check that their measurements are right.
+
+00:00:40.218 --> 00:00:46.404
+Its certificate says that the brass contains 178 milligrams of arsenic per kilogram.
+
+00:00:46.904 --> 00:00:49.443
+But why should a laboratory believe that number?
+
+00:00:50.043 --> 00:01:04.123
+The answer is quality infrastructure: the system of organisations, policies, laws and practices that supports the quality, safety and environmental soundness of goods, services and processes.
+
+00:01:04.623 --> 00:01:07.546
+It has five parts, and each has its own actors.
+
+00:01:08.046 --> 00:01:16.195
+Metrology makes measurements comparable worldwide, back to the SI units; in Germany, this is the task of PTB.
+
+00:01:16.695 --> 00:01:32.780
+Standardisation sets the rules: ISO and IEC worldwide, CEN and CENELEC in Europe, and DIN and DKE in Germany publish standards, such as ISO 17034 for reference material producers.
+
+00:01:33.280 --> 00:01:42.966
+Accreditation confirms that an organisation is competent to work to those standards; in Germany, this is DAkkS, the national accreditation body.
+
+00:01:43.466 --> 00:02:00.703
+Conformity assessment is the work itself: testing, calibration, certification, such as the GS mark for product safety, and producing reference materials; BAM, for example, calibrates instruments as a service and produces reference materials.
+
+00:02:01.203 --> 00:02:05.107
+And market surveillance authorities check the products that are on sale.
+
+00:02:05.607 --> 00:02:10.108
+Today, a laboratory believes the number because of who stands behind it.
+
+00:02:10.608 --> 00:02:19.739
+DAkkS has accredited BAM as a reference material producer, and DAkkS was appointed by the German state as its national accreditation body.
+
+00:02:20.239 --> 00:02:29.327
+That chain of trust already exists, but it lives on paper, and checking it means reading documents, checking published lists and making phone calls.
+
+00:02:29.827 --> 00:02:38.254
+Quality infrastructure is becoming digital, with digital certificates and online registers, and soon with digital product passports.
+
+00:02:38.754 --> 00:02:46.242
+But each of them stands alone: software can read one document, but it cannot follow why that document should be trusted.
+
+00:02:46.742 --> 00:02:54.464
+A verifiable credential is a digital statement that anyone can check; it is an open W3C standard.
+
+00:02:54.964 --> 00:03:01.919
+Three roles take part: an issuer signs it, a holder keeps it and passes it on, and a verifier checks it.
+
+00:03:02.419 --> 00:03:13.832
+Here, BAM issues the certificate, the laboratory that bought the disc holds it, and whoever relies on the result, such as the laboratory's auditor or its software, verifies it.
+
+00:03:14.332 --> 00:03:28.882
+Inside, the credential has fields: the issuer; the subject, which is what the statement is about, here the batch of discs; the claim itself; when it is valid; where to check whether it has been revoked; and the evidence it rests on.
+
+00:03:29.382 --> 00:03:37.403
+At the bottom is the proof: the issuer's digital signature over all the other fields, so that nothing can be changed unnoticed.
+
+00:03:37.903 --> 00:03:41.082
+So is a valid signature enough to trust a certificate?
+
+00:03:41.682 --> 00:03:47.804
+Anyone can create a key and sign a certificate of their own, and that signature checks out just as well.
+
+00:03:48.304 --> 00:03:53.510
+A signature tells you who signed, but not whether they were allowed to certify this value.
+
+00:03:54.010 --> 00:03:59.450
+With VC4QI, every link of the chain of trust becomes a credential of its own.
+
+00:03:59.950 --> 00:04:10.275
+At the top is the appointment: the German state issues it, and DAkkS is its subject and holder; it says that DAkkS is Germany's national accreditation body.
+
+00:04:10.775 --> 00:04:18.818
+Under it, DAkkS issues BAM's accreditation as a reference material producer, for element contents in metals and alloys.
+
+00:04:19.318 --> 00:04:29.024
+Within that accreditation, BAM keeps its own, narrower scope: arsenic from 50 to 500 milligrams per kilogram, measured with one method.
+
+00:04:29.524 --> 00:04:35.370
+A laboratory, also accredited by DAkkS, studies whether all discs of this batch are the same.
+
+00:04:35.870 --> 00:04:41.843
+At the bottom sits the certificate itself, issued by BAM, which uses that study as evidence.
+
+00:04:42.343 --> 00:04:51.815
+In its terms of use, each credential names the credential it was issued under, together with a digital fingerprint of that credential's exact content.
+
+00:04:52.315 --> 00:04:57.264
+Change a single digit anywhere in the chain, and the fingerprint no longer matches.
+
+00:04:57.764 --> 00:05:03.567
+The verifier then walks up the chain, link by link, like a window moving from card to card.
+
+00:05:04.067 --> 00:05:11.128
+For each link it checks the signature, whether the credential is still valid, and whether its scope really covers the claim.
+
+00:05:11.628 --> 00:05:17.495
+It stops at a root that the verifier has chosen to trust, never at one the certificate suggests.
+
+00:05:17.995 --> 00:05:21.984
+For a laboratory in Germany, that root can be the state's appointment.
+
+00:05:22.484 --> 00:05:34.900
+A laboratory abroad may not know the German state, but it trusts Global ACI, the Global Accreditation Cooperation, in which accreditation bodies around the world evaluate one another.
+
+00:05:35.400 --> 00:05:43.102
+Its credential recognises DAkkS, so the same certificate can be checked in Brazil or in Japan, by a different route.
+
+00:05:43.602 --> 00:05:46.716
+For every claim, the verifier asks two questions.
+
+00:05:47.216 --> 00:05:52.080
+First, can it establish the facts? If it cannot, the answer is not established.
+
+00:05:52.580 --> 00:05:57.380
+Second, do the facts support the claim? Then the answer is accept, or reject.
+
+00:05:57.880 --> 00:06:05.134
+Trust can also change: if the accreditation is suspended, the same check on the same certificate now says no.
+
+00:06:05.634 --> 00:06:09.623
+And if a piece of evidence is missing, the answer is not established.
+
+00:06:10.123 --> 00:06:12.662
+And the chain does not stop at the certificate.
+
+00:06:13.162 --> 00:06:18.175
+A laboratory that measures with this disc can cite its certificate in a test report.
+
+00:06:18.675 --> 00:06:30.728
+And in the future, a digital product passport will cite that report in turn: scan the QR code on a product, and see its data, its certificates, and the chain behind each of them.
+
+00:06:31.228 --> 00:06:33.724
+The number on the certificate has not changed.
+
+00:06:34.224 --> 00:06:40.155
+What has changed is that a computer can now check, automatically, everything that stands behind it.
+
+00:06:40.655 --> 00:06:45.178
+You can try all of this yourself in the demonstrator of VC4QI.
+
