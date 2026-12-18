@@ -68,11 +68,13 @@ This repository contains the source of [qi-data-lab.github.io](https://qi-data-l
 | Film files: MP4, WebVTT captions and poster JPG | [`assets/video/`](assets/video/) (also used by the VC4QI landing page at `/VC4QI/`) |
 | Application examples | [`_includes/applications.html`](_includes/applications.html) |
 | About text, navigation, or footer | [`_includes/about.html`](_includes/about.html), [`_includes/header.html`](_includes/header.html), or [`_includes/footer.html`](_includes/footer.html) |
-| Page layout, styles, mobile menu, or caption toggles | [`index.html`](index.html), [`assets/site.css`](assets/site.css), [`assets/navigation.js`](assets/navigation.js), or [`assets/films.js`](assets/films.js) |
+| Page layout, styles, mobile menu, or caption toggles | [`index.html`](index.html), [`assets/site.css`](assets/site.css), [`assets/navigation.js`](assets/navigation.js), or [`assets/site.js`](assets/site.js) (hero animation, Replay, caption toggles) |
+| Typeface (Noto Sans, OFL 1.1) | [`assets/fonts/`](assets/fonts/) |
+| Illustrations | [`assets/ill/`](assets/ill/) (see its README for provenance) |
 
 ### Replace a film
 
-Copy the new `vc4qi_<rm|gs>_en.mp4` and `.vtt` into `assets/video/` under the same names. Make the poster from a frame that shows the verifier checking the chain, not the title card, for example `ffmpeg -ss 400 -i vc4qi_rm_en.mp4 -frames:v 1 -vf scale=1280:-1 -q:v 4 vc4qi_rm_en.jpg`. Update the duration in `_includes/films.html`. Keep each file under GitHub's 100 MB limit, and keep the GS film's description framed as a research example with a fictional GS body, manufacturer and product.
+Copy the new `vc4qi_<rm|gs>_en.mp4` and `.vtt` into `assets/video/` under the same names. Make the poster from a frame that shows the verifier checking the chain, not the title card, for example `ffmpeg -ss 400 -i vc4qi_rm_en.mp4 -frames:v 1 -vf scale=1280:-1 -q:v 4 vc4qi_rm_en.jpg` (the current GS poster is taken at 353 s). Update the duration in `_includes/films.html`. Keep each file under GitHub's 100 MB limit, and keep the GS film's description framed as a research example with a fictional GS body, manufacturer and product.
 
 ### Add a publication
 
@@ -84,7 +86,7 @@ Open a pull request with your changes. After it is merged, GitHub Pages builds t
 
 ### Design
 
-The site uses BAM’s navy (`#001F33`), cyan (`#009EE3`) and red (`#D40F14`) on light backgrounds. The QI Data Lab mark identifies the research site.
+The site shares its look with the VC4QI explainer films: ink (`#002832`), petrol (`#00556E`), cyan (`#00AFF0`) and red (`#D2001E`) on white and light grey, with green and amber as status colours. Text is set in Noto Sans. The colour tokens are defined at the top of `assets/site.css`. The hero chain animates once and shows its end state when the visitor prefers reduced motion. The QI Data Lab mark identifies the research site.
 
 ## Contributing and contact
 

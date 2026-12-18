@@ -1,47 +1,48 @@
-<section class="section section-tinted" id="films" aria-labelledby="films-title">
-  <div class="container">
-    <div class="section-heading">
-      <h2 id="films-title">VC4QI explainer films</h2>
-      <p>Two short films show how VC4QI turns the trust behind a certificate into something a computer can check. Each film follows one result through the chain of trust to a verifier, which decides whether it can rely on it. Both are research examples: the credentials in them are illustrative.</p>
+<section class="sec band" id="films" aria-labelledby="films-title">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <span class="label">Explainer films</span>
+      <h2 id="films-title">Seven minutes from a certificate to a decision</h2>
+      <p>Each film follows one result through its chain of trust to a verifier, which decides whether it can rely on it. Both are research examples with illustrative credentials.</p>
     </div>
-    <div class="film-grid">
-      <article class="film-card" id="film-rm" aria-labelledby="film-rm-title">
-        <div class="film-frame">
+    <div class="films">
+      <article class="film" id="film-rm" aria-labelledby="film-rm-title" data-reveal>
+        <div class="screen">
           <video id="film-rm-video" controls preload="none" playsinline width="1920" height="1080" poster="assets/video/vc4qi_rm_en.jpg" aria-labelledby="film-rm-title" aria-describedby="film-rm-summary">
             <source src="assets/video/vc4qi_rm_en.mp4" type="video/mp4">
             <track kind="captions" src="assets/video/vc4qi_rm_en.vtt" srclang="en" label="English" default>
             <p>Your browser cannot play this film. <a href="assets/video/vc4qi_rm_en.mp4">Download it as MP4</a>.</p>
           </video>
         </div>
-        <div class="film-body">
-          <p class="film-meta"><span>Reference material</span><time datetime="PT7M0S">7 min</time><span>English subtitles</span></p>
+        <div class="film-text">
+          <div class="chips"><span class="chip info">Reference material</span><span class="chip info">7 min</span><span class="chip info">English subtitles</span></div>
           <h3 id="film-rm-title">A certified reference material, from producer to verifier</h3>
-          <p id="film-rm-summary">Follows the BAM certified reference material BAM-M375a from its producer through DAkkS accreditation, and Global ACI recognition for a laboratory abroad, to a verifier.</p>
-          <p class="film-note">BAM-M375a is a real BAM reference material. The credentials, scope entry and homogeneity study shown are illustrative.</p>
-          <div class="film-actions">
-            <button class="caption-toggle" type="button" aria-pressed="true" data-video="film-rm-video" hidden>Captions</button>
-            <a class="button" href="https://qi-data-lab.github.io/VC4QI/demo/rm/">Reference material demo</a>
-            <a href="assets/video/vc4qi_rm_en.vtt">Transcript (WebVTT)</a>
+          <p id="film-rm-summary">Follows BAM-M375a from its producer through DAkkS accreditation, and Global ACI recognition for a laboratory abroad, to a verifier.</p>
+          <p class="note">BAM-M375a is a real BAM reference material. The credentials, scope entry and homogeneity study shown are illustrative.</p>
+          <div class="film-do">
+            <button class="cc" type="button" aria-pressed="true" data-video="film-rm-video" hidden>Captions</button>
+            <a class="go" href="https://qi-data-lab.github.io/VC4QI/demo/rm/">Try the demo</a>
+            <a href="assets/video/vc4qi_rm_en.vtt">Transcript</a>
           </div>
         </div>
       </article>
-      <article class="film-card" id="film-gs" aria-labelledby="film-gs-title">
-        <div class="film-frame">
+      <article class="film" id="film-gs" aria-labelledby="film-gs-title" data-reveal>
+        <div class="screen">
           <video id="film-gs-video" controls preload="none" playsinline width="1920" height="1080" poster="assets/video/vc4qi_gs_en.jpg" aria-labelledby="film-gs-title" aria-describedby="film-gs-summary film-gs-note">
             <source src="assets/video/vc4qi_gs_en.mp4" type="video/mp4">
             <track kind="captions" src="assets/video/vc4qi_gs_en.vtt" srclang="en" label="English" default>
             <p>Your browser cannot play this film. <a href="assets/video/vc4qi_gs_en.mp4">Download it as MP4</a>.</p>
           </video>
         </div>
-        <div class="film-body">
-          <p class="film-meta"><span>GS mark</span><time datetime="PT7M13S">7 min</time><span>English subtitles</span></p>
+        <div class="film-text">
+          <div class="chips"><span class="chip info">GS mark</span><span class="chip info">7 min</span><span class="chip info">English subtitles</span></div>
           <h3 id="film-gs-title">A product with the GS mark, from GS body to verifier</h3>
           <p id="film-gs-summary">Follows a hair dryer with the GS mark through the GS body, its DAkkS accreditation and its ZLS authorization, to a verifier.</p>
-          <p class="film-note" id="film-gs-note">This is a research example of one possible VC4QI application. The GS body, the manufacturer and the product are fictional.</p>
-          <div class="film-actions">
-            <button class="caption-toggle" type="button" aria-pressed="true" data-video="film-gs-video" hidden>Captions</button>
-            <a class="button" href="https://qi-data-lab.github.io/VC4QI/demo/gs/">GS mark demo</a>
-            <a href="assets/video/vc4qi_gs_en.vtt">Transcript (WebVTT)</a>
+          <p class="note" id="film-gs-note">A research example of one possible VC4QI application. The GS body, the manufacturer and the product are fictional.</p>
+          <div class="film-do">
+            <button class="cc" type="button" aria-pressed="true" data-video="film-gs-video" hidden>Captions</button>
+            <a class="go" href="https://qi-data-lab.github.io/VC4QI/demo/gs/">Try the demo</a>
+            <a href="assets/video/vc4qi_gs_en.vtt">Transcript</a>
           </div>
         </div>
       </article>
